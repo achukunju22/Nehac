@@ -1,0 +1,34 @@
+import { AppBar, Button, Toolbar } from '@mui/material'
+import React from 'react'
+import { Link } from 'react-router-dom'
+const NavBar = () => {
+  return (
+    <div>
+        <AppBar>
+            <Toolbar>
+            <h3>myapp</h3>&nbsp;&nbsp;
+            <Link to="login">
+            <Button variant='contained'color='success'>login</Button>
+            </Link>&nbsp;&nbsp;
+            <Link to="/signup">
+            <Button variant='contained'color='success'>Signup</Button>
+            </Link>&nbsp;&nbsp;
+            <Link to="/state">
+            <Button variant='contained'color='success'>state</Button>
+            </Link>&nbsp;&nbsp;
+
+            <Link to="/Name">
+            <Button variant='contained'color='success'>Name</Button>
+            </Link>&nbsp;&nbsp;
+            <Link to="/Api">
+            <Button variant='contained'color='success'>Api</Button>
+            </Link>
+            </Toolbar>
+        </AppBar>
+       
+
+    </div>
+  )
+}
+
+export default NavBar
